@@ -1,28 +1,28 @@
 # My Social App
 
-O rețea socială simplă unde poți să îți creezi un cont, să adaugi prieteni, să publici texte și imagini și să dai like la postări.
+My Social App ist ein einfaches soziales Netzwerk. Du kannst ein Konto erstellen, Freunde hinzufügen, Texte und Bilder posten und Beiträge liken.
 
-Interfața folosește React, Redux Toolkit și Material UI. Serverul folosește Node.js și Express, iar datele sunt stocate în MongoDB.
+Die Benutzeroberfläche verwendet React, Redux Toolkit und Material UI. Der Server läuft mit Node.js und Express. Die Daten werden in MongoDB gespeichert.
 
-## Cum pornești aplicația
+## So startest du die App
 
-Ai nevoie de Node.js, npm și o bază de date MongoDB.
+Du brauchst Node.js, npm und eine MongoDB-Datenbank.
 
-### 1. Configurează serverul
+### 1. Server einrichten
 
-Creează fișierul `server/.env`. Dacă folosești MongoDB local, pornește serviciul și adaugă în fișier următoarele valori.
+Erstelle die Datei `server/.env`. Wenn du MongoDB lokal verwendest, starte den MongoDB-Dienst und trage die folgenden Werte in die Datei ein.
 
 ```env
 MONGO_URL=mongodb://127.0.0.1:27017
-JWT_SECRET=cheia_ta_secreta
+JWT_SECRET=dein_geheimer_schluessel
 PORT=5500
 ```
 
-Înlocuiește `cheia_ta_secreta` cu o cheie aleatorie. Dacă folosești MongoDB Atlas, pune adresa de conectare în `MONGO_URL`.
+Ersetze `dein_geheimer_schluessel` durch einen zufällig generierten Schlüssel. Wenn du MongoDB Atlas verwendest, trage die Verbindungsadresse unter `MONGO_URL` ein.
 
-### 2. Pornește serverul
+### 2. Server starten
 
-Deschide un terminal în folderul principal al proiectului și rulează
+Öffne ein Terminal im Hauptordner des Projekts und führe diese Befehle aus.
 
 ```bash
 cd server
@@ -30,9 +30,9 @@ npm ci
 npm run dev
 ```
 
-### 3. Pornește interfața
+### 3. Benutzeroberfläche starten
 
-Deschide un al doilea terminal în folderul principal și rulează
+Öffne ein zweites Terminal im Hauptordner des Projekts und führe diese Befehle aus.
 
 ```bash
 cd client
@@ -40,4 +40,4 @@ npm ci
 npm run dev
 ```
 
-Deschide în browser adresa afișată de Vite, de obicei `http://localhost:5173`.
+Öffne die von Vite angezeigte Adresse im Browser. Meistens ist das `http://localhost:5173`.
